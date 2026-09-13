@@ -7,6 +7,14 @@ version '1.0.0'
 
 lua54 'yes'
 
+ui_page 'ui/index.html'
+
+files {
+    'ui/index.html',
+    'ui/style.css',
+    'ui/script.js'
+}
+
 shared_scripts {
     'config.lua'
 }

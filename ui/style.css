@@ -1,0 +1,82 @@
+* {
+    box-sizing: border-box;
+    user-select: none;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 50px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+#bag-container {
+    background: rgba(15, 23, 42, 0.9);
+    border: 2px solid rgba(59, 130, 246, 0.5);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+}
+
+.bag-header {
+    color: #f8fafc;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.slots-grid {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 600px;
+}
+
+.slot {
+    width: 75px;
+    height: 75px;
+    background: rgba(30, 41, 59, 0.8);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    transition: all 0.2s ease;
+}
+
+.slot:hover {
+    border-color: #3b82f6;
+    background: rgba(51, 65, 85, 0.9);
+}
+
+.slot .item-icon {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.slot .item-count {
+    position: absolute;
+    bottom: 4px;
+    right: 6px;
+    color: #94a3b8;
+    font-size: 11px;
+    font-weight: bold;
+}
